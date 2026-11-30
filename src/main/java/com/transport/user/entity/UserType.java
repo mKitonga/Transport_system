@@ -5,5 +5,6 @@ public enum UserType {
     SACCO_DRIVER,
     SCHOOL_ADMIN,
     SCHOOL_DRIVER,
-    PARENT
+    PARENT,
+    STS_USER
 }

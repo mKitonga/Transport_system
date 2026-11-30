@@ -36,6 +36,7 @@ public class PermissionsController {
 
         var permissionViews = page.getContent()
                 .stream()
+                .sorted(java.util.Comparator.comparing(com.transport.permissions.entity.Permission::getPermissionName))
                 .map(PermissionView::new)
                 .toList();
 

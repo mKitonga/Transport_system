@@ -204,6 +204,10 @@ class AuthenticationFilter<U extends User> extends OncePerRequestFilter {
         if (servletPath.contains("/parent")) {
             return UserType.PARENT;
         }
+
+        if (servletPath.contains("/sts-users") || servletPath.contains("/auth-groups")) {
+            return UserType.STS_USER;
+        }
         return null;
     }
 
