@@ -91,7 +91,7 @@ public class TripController {
     }
 
     @PreAuthorize("hasAuthority('EDIT_TRIP')")
-    @PutMapping("/edit/{tripId}/daily-pickup-trip")
+    @PutMapping("/edit/daily-pickup-trip/{tripId}")
     public EntityApiResponse<DailyPickupTripView> editDailyPickupTrip(
             @PathVariable String tripId,
             @RequestBody @Valid RegisterDailyPickupTripForm form,
@@ -105,7 +105,7 @@ public class TripController {
     }
 
     @PreAuthorize("hasAuthority('EDIT_TRIP')")
-    @PutMapping("/edit/{tripId}/educational-trip")
+    @PutMapping("/edit/educational-trip/{tripId}")
     public EntityApiResponse<EducationalTripView> editEducationalTrip(
             @PathVariable String tripId,
             @RequestBody @Valid RegisterEducationalTripForm form,
@@ -119,7 +119,7 @@ public class TripController {
     }
 
     @PreAuthorize("hasAuthority('EDIT_TRIP')")
-    @PutMapping("/edit/{tripId}/closing-day-trip")
+    @PutMapping("/edit/closing-day-trip/{tripId}")
     public EntityApiResponse<ClosingDayTripView> editClosingDayTrip(
             @PathVariable String tripId,
             @RequestBody @Valid RegisterClosingDayTripForm form,
