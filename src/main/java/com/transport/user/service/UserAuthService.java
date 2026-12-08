@@ -1,5 +1,6 @@
 package com.transport.user.service;
 
+import com.transport.User.entity.User;
 import com.transport.authentication.Entity.UsernameType;
 import com.transport.authentication.Entity.VerificationCode;
 import com.transport.authentication.Entity.VerificationCodeUse;
@@ -10,7 +11,6 @@ import com.transport.authentication.form.*;
 import com.transport.authentication.view.AuthView;
 import com.transport.authentication.view.Jwt;
 import com.transport.permissions.service.PermissionReadService;
-import com.transport.user.entity.User;
 import com.transport.user.entity.UserStatus;
 import com.transport.user.entity.UserType;
 import com.transport.user.repository.UserRepository;

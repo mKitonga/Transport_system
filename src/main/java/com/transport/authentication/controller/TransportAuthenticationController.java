@@ -1,6 +1,6 @@
 package com.transport.authentication.controller;
 
-import com.transport.user.entity.User;
+import com.transport.User.entity.User;
 import com.transport.user.service.TransportUserAuthService;
 import com.transport.user.service.UserRegistrationService;
 import com.transport.user.service.UserAuthService;

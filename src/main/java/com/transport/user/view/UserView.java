@@ -1,7 +1,7 @@
 package com.transport.user.view;
 
+import com.transport.User.entity.User;
 import com.transport.user.entity.UserStatus;
-import com.transport.user.entity.User;
 import com.transport.user.entity.UserType;
 import com.transport.liby.view.BaseView;
 

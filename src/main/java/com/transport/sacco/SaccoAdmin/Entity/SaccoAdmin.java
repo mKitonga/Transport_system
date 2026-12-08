@@ -1,8 +1,9 @@
 package com.transport.sacco.SaccoAdmin.Entity;
 
+import com.transport.User.entity.User;
 import com.transport.routes.Entity.Terminal;
 import com.transport.sacco.Entity.Sacco;
-import com.transport.user.entity.User;
+
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

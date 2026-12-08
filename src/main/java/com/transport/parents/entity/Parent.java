@@ -1,8 +1,8 @@
 package com.transport.parents.entity;
 
+import com.transport.User.entity.User;
 import com.transport.school.Entity.School;
 import com.transport.school.Entity.SchoolGrade;
-import com.transport.user.entity.User;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.FetchType;

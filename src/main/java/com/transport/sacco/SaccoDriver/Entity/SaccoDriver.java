@@ -1,8 +1,8 @@
 package com.transport.sacco.SaccoDriver.Entity;
 
+import com.transport.User.entity.User;
 import com.transport.routes.Entity.Route;
 import com.transport.sacco.Entity.Sacco;
-import com.transport.user.entity.User;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

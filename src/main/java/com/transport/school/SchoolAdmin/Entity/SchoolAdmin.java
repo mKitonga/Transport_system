@@ -1,7 +1,7 @@
 package com.transport.school.SchoolAdmin.Entity;
 
+import com.transport.User.entity.User;
 import com.transport.school.Entity.School;
-import com.transport.user.entity.User;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

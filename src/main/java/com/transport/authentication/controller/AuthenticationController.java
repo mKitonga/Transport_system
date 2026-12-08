@@ -1,10 +1,10 @@
 package com.transport.authentication.controller;
 
+import com.transport.User.entity.User;
 import com.transport.authentication.Validator.VerificationCodeExists;
 import com.transport.authentication.form.*;
 import com.transport.authentication.view.AuthView;
 import com.transport.authentication.view.VerificationCodeView;
-import com.transport.user.entity.User;
 import com.transport.user.service.UserAuthService;
 import com.transport.liby.service.Message;
 import com.transport.liby.view.ApiResponse;

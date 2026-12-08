@@ -1,6 +1,7 @@
 package com.transport.user.repository;
 
-import com.transport.user.entity.User;
+
+import com.transport.User.entity.User;
 import com.transport.user.entity.UserStatus;
 import com.transport.liby.repository.BaseJpaRepository;
 import org.springframework.data.jpa.domain.Specification;

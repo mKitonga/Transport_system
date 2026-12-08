@@ -4,7 +4,7 @@ import com.auth0.jwt.JWT;
 import com.auth0.jwt.algorithms.Algorithm;
 import com.auth0.jwt.exceptions.JWTVerificationException;
 import com.auth0.jwt.interfaces.DecodedJWT;
-import com.transport.user.entity.User;
+import com.transport.User.entity.User;
 import com.transport.user.entity.UserType;
 import com.transport.liby.exception.CommonRuntimeException;
 import com.transport.liby.exception.ExceptionType;
