@@ -1,6 +1,6 @@
 package com.transport.authentication.Validator;
 
-import com.transport.User.entity.User;
+import com.transport.user.entity.User;
 import com.transport.user.repository.TransportUserRepository;
 import com.transport.liby.service.BaseJpaRepoReadService;
 import jakarta.validation.ConstraintValidator;

@@ -1,6 +1,6 @@
 package com.transport.user.service;
 
-import com.transport.User.entity.User;
+import com.transport.user.entity.User;
 import com.transport.liby.service.FormatUtil;
 import com.transport.liby.service.Message;
 import com.transport.notification.email.EmailService;

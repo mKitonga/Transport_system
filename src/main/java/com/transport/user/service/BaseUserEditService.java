@@ -1,6 +1,6 @@
 package com.transport.user.service;
 
-import com.transport.User.entity.User;
+import com.transport.user.entity.User;
 import com.transport.user.entity.UserStatus;
 import com.transport.user.form.userEditForm;
 import com.transport.user.repository.UserRepository;

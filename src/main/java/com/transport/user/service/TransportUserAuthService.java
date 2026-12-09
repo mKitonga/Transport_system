@@ -1,6 +1,6 @@
 package com.transport.user.service;
 
-import com.transport.User.entity.User;
+import com.transport.user.entity.User;
 import com.transport.user.entity.UserType;
 import com.transport.user.repository.TransportUserRepository;
 import org.springframework.stereotype.Service;

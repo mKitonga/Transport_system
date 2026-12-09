@@ -1,6 +1,6 @@
 package com.transport.sacco.SaccoAdmin.Entity;
 
-import com.transport.User.entity.User;
+import com.transport.user.entity.User;
 import com.transport.routes.Entity.Terminal;
 import com.transport.sacco.Entity.Sacco;
 

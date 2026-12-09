@@ -1,6 +1,6 @@
 package com.transport.sts.entity;
 
-import com.transport.User.entity.User;
+import com.transport.user.entity.User;
 import com.transport.user.entity.UserType;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Table;

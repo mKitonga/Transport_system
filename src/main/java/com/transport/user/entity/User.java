@@ -1,8 +1,6 @@
-package com.transport.User.entity;
+package com.transport.user.entity;
 
 import com.transport.liby.entity.BaseJpaEntity;
-import com.transport.user.entity.UserStatus;
-import com.transport.user.entity.UserType;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

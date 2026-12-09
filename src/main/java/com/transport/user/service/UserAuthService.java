@@ -1,6 +1,6 @@
 package com.transport.user.service;
 
-import com.transport.User.entity.User;
+import com.transport.user.entity.User;
 import com.transport.authentication.Entity.UsernameType;
 import com.transport.authentication.Entity.VerificationCode;
 import com.transport.authentication.Entity.VerificationCodeUse;

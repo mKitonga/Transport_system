@@ -1,6 +1,6 @@
 package com.transport.authentication.controller;
 
-import com.transport.User.entity.User;
+import com.transport.user.entity.User;
 import com.transport.authentication.Validator.VerificationCodeExists;
 import com.transport.authentication.form.*;
 import com.transport.authentication.view.AuthView;
@@ -22,6 +22,18 @@ import static com.transport.liby.service.SystemConfig.STS_USER_BASE_URL;
 @RequestMapping(STS_USER_BASE_URL + "/auth")
 public abstract class AuthenticationController<U extends User> {
     protected abstract UserAuthService<U, ?> getAuthService();
+
+    @PostMapping("register")
+    public EntityApiResponse<AuthView> register(
+            @RequestBody @Valid RegisterForm form,
+            Locale locale) {
+        var authView = getAuthService().register(form);
+
+        return new EntityApiResponse<>(
+                Message.get("registration.success", locale),
+                authView
+        );
+    }
 
     @PostMapping("init-login")
     public EntityApiResponse<VerificationCodeView> initLogin(
